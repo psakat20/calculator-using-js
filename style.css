@@ -1,0 +1,79 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+body{
+    width: 100%;
+    height: 100vh;
+    background: gray;
+    display: grid;
+    place-content: center;
+}
+.box{
+    width: 310px;
+    height: 350px;
+    background: rgba(0, 0, 0, 0.655);
+    border-radius: 5px;
+    overflow: hidden;
+    box-shadow: 1px 5px 8px rgba(0, 0, 0, 0.388);
+}
+.box .screen{
+    width: 100%;
+    height: 80px;
+    border: 4px solid rgba(0, 0, 0, 0.655);
+    background: lightskyblue;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    padding: 0 5%;
+    
+}
+.box .screen p{
+    font-size: 2em;
+    columns: black;
+    font-weight: 520;
+}
+.box .button-container{
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 15px;
+    padding: 0 5%;
+    margin-top: 30px;
+}
+.box .button-container button{
+    width: 100%;
+    height: 30px;
+    border: 1px solid whitesmoke;
+    border-radius: 4px;
+    outline: none;
+    background: lightpink;
+    font-size: 15px;
+    font-weight: 300;
+    cursor: pointer;
+    transition: all ease-in 0.5s;
+    box-shadow: inset 0px -4px 4px rgba(0, 0, 0, 0.619);
+}
+.box .button-container button:active{
+    box-shadow: inset 0px 4px 4px rgba(0, 0, 0, 0.619);
+}
+.box .button-container .operator{
+    background: rgba(255, 0, 0, 0.454);
+    color: white;
+    box-shadow: inset 0px -4px 4px rgba(0, 0, 0, 0.619);
+    font-weight: bold;
+}
+.box .button-container .operator:active{
+    box-shadow: inset 0px 4px 4px rgba(0, 0, 0, 0.619);
+}
+.box .button-container .zero{
+    background: rgba(172, 99, 241, 0.989);
+    font-weight: bold;
+    color: white;
+}
+.box .button-container .equal{
+    background: lightgreen;
+}
